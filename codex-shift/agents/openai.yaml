@@ -1,0 +1,4 @@
+interface:
+  display_name: "CodexShift"
+  short_description: "Route Codex work across Sol, Terra, and Luna"
+  default_prompt: "Use $codex-shift to route this task to the right Codex role with explicit checks and stop conditions."
